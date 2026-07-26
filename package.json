@@ -1,0 +1,22 @@
+{
+  "name": "papermarket",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Paper-trading stock market simulator with real market data and virtual money. Educational only — no real money.",
+  "scripts": {
+    "dev": "vite --port 5177 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5177 --strictPort"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "vite": "^6.0.0"
+  }
+}
